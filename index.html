@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Студия ремонта - ремонт телефонов, ноутбуков и техники в Балашихе</title>
+    <meta
+      name="description"
+      content="Студия ремонта в Балашихе, мкр. Саввино: ремонт телефонов, ноутбуков и техники, защитные пленки, стекла, аксессуары, фото на документы и печать."
+    >
+    <meta name="theme-color" content="#111111">
+    <meta name="robots" content="index, follow">
+    <link rel="preload" href="assets/hero-repair.jpg" as="image" fetchpriority="high">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="quiz.css">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Студия ремонта - сервисный центр в Балашихе">
+    <meta
+      property="og:description"
+      content="Ремонт телефонов, ноутбуков и техники. Аксессуары, защитные пленки, стекла, печать и копицентр в мкр. Саввино."
+    >
+    <meta property="og:image" content="assets/hero-repair.jpg">
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Студия ремонта",
+        "image": "assets/hero-repair.jpg",
+        "telephone": "+7 915 038-54-74",
+        "email": "Bogdan2023@inbox.ru",
+        "priceRange": "₽₽",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "reviewCount": "31"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Саввинская улица, 10",
+          "addressLocality": "Балашиха",
+          "addressRegion": "Московская область",
+          "addressCountry": "RU"
+        },
+        "areaServed": "Балашиха, микрорайон Саввино, Московская область",
+        "openingHours": "Mo-Su 09:00-22:00",
+        "sameAs": [
+          "https://yandex.ru/maps/org/studiya_remonta/223402604458/"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Студия ремонта на главную">
+        <span class="brand__mark">СР</span>
+        <span>
+          <span class="brand__name">Студия ремонта</span>
+          <span class="brand__sub">ремонт · аксессуары · печать</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Открыть меню</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="#services">Услуги</a>
+        <a href="#quiz">Подбор услуги</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="#why">Почему мы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="call-link" href="tel:+79150385474">Позвонить</a>
+        <button class="cart-button" type="button" data-open-cart aria-label="Открыть корзину заявки">
+          <span>Заявка</span>
+          <strong data-cart-count>0</strong>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__image" aria-hidden="true">
+          <img src="assets/hero-repair.jpg" width="1600" height="800" alt="" fetchpriority="high">
+        </div>
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="hero__content page-shell">
+          <div class="hero__copy">
+            <p class="eyebrow">Сервисный центр в мкр. Саввино</p>
+            <h1 id="hero-title">Ремонт телефонов, ноутбуков и техники в Балашихе</h1>
+            <p class="hero__lead">
+              Быстрая диагностика, честная цена до ремонта, гарантия на работы.
+              Пленки, стекла, аксессуары, фото и печать документов - в одном месте.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--gold" href="#quiz"><img class="button-icon" src="assets/icons/fast-diagnostics.svg" alt="">Узнать стоимость ремонта</a>
+              <a class="button button--light" href="https://wa.me/79150385474" target="_blank" rel="noopener"><img class="button-icon" src="assets/icons/whatsapp.svg" alt="">Написать в WhatsApp</a>
+              <a class="button button--line" href="https://yandex.ru/maps/org/studiya_remonta/223402604458/" target="_blank" rel="noopener"><img class="button-icon" src="assets/icons/map.svg" alt="">Открыть в Яндекс Картах</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Краткая информация о сервисе">
+            <div class="hero-panel__badge">Рядом с Пятерочкой</div>
+            <div class="rating-card">
+              <span class="rating-card__score">5.0</span>
+              <span>рейтинг на Яндекс Картах</span>
+              <strong>31 отзыв</strong>
+            </div>
+            <dl class="hero__facts">
+              <div>
+                <dt>от 15 мин</dt>
+                <dd>диагностика</dd>
+              </div>
+              <div>
+                <dt>до ремонта</dt>
+                <dd>согласуем цену</dd>
+              </div>
+              <div>
+                <dt>09:00-22:00</dt>
+                <dd>ежедневно</dd>
+              </div>
+              <div>
+                <dt>Саввино</dt>
+                <dd>рядом с Пятерочкой</dd>
+              </div>
+            </dl>
+            <a class="button button--gold hero-panel__cta" href="#quiz">Подобрать услугу за 30 секунд</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="quick-strip page-shell" aria-label="Преимущества">
+        <span><img class="icon feature-icon" src="assets/icons/warranty.svg" alt="">Гарантия на работы</span>
+        <span><img class="icon feature-icon" src="assets/icons/card-payment.svg" alt="">Оплата картой</span>
+        <span><img class="icon feature-icon" src="assets/icons/wifi.svg" alt="">Wi-Fi</span>
+        <span><img class="icon feature-icon" src="assets/icons/documents-photo.svg" alt="">Срочное фото</span>
+        <span><img class="icon feature-icon" src="assets/icons/protective-glass.svg" alt="">Пленки и стекла в наличии</span>
+      </section>
+
+      <section class="quiz-section" id="quiz" aria-labelledby="quiz-title">
+        <div class="page-shell quiz-shell">
+          <div class="quiz-intro">
+            <p class="eyebrow">Быстрый подбор</p>
+            <h2 id="quiz-title">Подберите услугу за 30 секунд</h2>
+            <p>Ответьте на несколько вопросов — мастер подскажет цену, сроки и наличие деталей</p>
+            <ul class="quiz-benefits">
+              <li>Без длинного каталога и лишних звонков</li>
+              <li>Заявка сразу откроется в WhatsApp</li>
+              <li>Цена не выдумывается: мастер уточнит ее после диагностики</li>
+            </ul>
+          </div>
+          <div class="quiz-card" data-quiz></div>
+        </div>
+      </section>
+
+      <section class="assortment-promo page-shell" aria-labelledby="assortment-title">
+        <div>
+          <p class="eyebrow">Полный каталог</p>
+          <h2 id="assortment-title">Стекла, пленки, кабели, зарядки, чехлы и аксессуары</h2>
+          <p>
+            Вынес каталог на отдельную страницу: там удобно смотреть ассортимент,
+            фильтровать позиции и добавлять товары или услуги в заявку.
+          </p>
+        </div>
+        <div class="assortment-promo__tags" aria-label="Разделы каталога">
+          <span><img class="mini-icon" src="assets/icons/film.svg" alt="">Пленки</span>
+          <span><img class="mini-icon" src="assets/icons/glass.svg" alt="">Стекла</span>
+          <span><img class="mini-icon" src="assets/icons/cable.svg" alt="">Кабели</span>
+          <span><img class="mini-icon" src="assets/icons/charger.svg" alt="">Зарядки</span>
+          <span><img class="mini-icon" src="assets/icons/case.svg" alt="">Чехлы</span>
+          <span><img class="mini-icon" src="assets/icons/print-copy.svg" alt="">Печать</span>
+        </div>
+        <a class="button button--gold" href="catalog.html"><img class="button-icon" src="assets/icons/accessories.svg" alt="">Открыть полный каталог</a>
+      </section>
+
+      <section class="section page-shell" id="services" aria-labelledby="services-title">
+        <div class="section__heading section__heading--center">
+          <p class="eyebrow">Услуги</p>
+          <h2 id="services-title">Ремонт, защита, печать и аксессуары в одном месте</h2>
+          <p>Карточки сделаны не “для красоты”, а чтобы клиент быстро нашел свою проблему и сразу добавил ее в заявку.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card service-card--featured">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/display-repair.svg" alt=""></span>
+            <h3>Замена дисплея</h3>
+            <p>Аккуратная замена экрана на смартфонах популярных брендов.</p>
+            <div class="service-card__bottom">
+              <strong>от 1 990 ₽</strong>
+              <button type="button" data-add-item="display">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/battery.svg" alt=""></span>
+            <h3>Замена аккумулятора</h3>
+            <p>Если телефон быстро садится, выключается или плохо держит заряд.</p>
+            <div class="service-card__bottom">
+              <strong>от 1 490 ₽</strong>
+              <button type="button" data-add-item="battery">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/charging-port.svg" alt=""></span>
+            <h3>Разъем зарядки</h3>
+            <p>Ремонтируем проблемы с зарядкой, кабелем и подключением.</p>
+            <div class="service-card__bottom">
+              <strong>от 1 490 ₽</strong>
+              <button type="button" data-add-item="charge-port">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/water-damage.svg" alt=""></span>
+            <h3>Чистка после воды</h3>
+            <p>Диагностика, чистка платы и восстановление после попадания влаги.</p>
+            <div class="service-card__bottom">
+              <strong>от 1 990 ₽</strong>
+              <button type="button" data-add-item="water-cleaning">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/laptop-repair.svg" alt=""></span>
+            <h3>Ремонт ноутбуков</h3>
+            <p>Диагностика, чистка, замена комплектующих, настройка системы.</p>
+            <div class="service-card__bottom">
+              <strong>от 1 500 ₽</strong>
+              <button type="button" data-add-item="laptop-repair">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/thermal-cleaning.svg" alt=""></span>
+            <h3>Чистка ноутбука</h3>
+            <p>Снижаем нагрев, шум и зависания с заменой термопасты.</p>
+            <div class="service-card__bottom">
+              <strong>от 2 990 ₽</strong>
+              <button type="button" data-add-item="laptop-cleaning">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/protective-glass.svg" alt=""></span>
+            <h3>Защитное стекло</h3>
+            <p>Подберем и аккуратно установим стекло на телефон, часы или планшет.</p>
+            <div class="service-card__bottom">
+              <strong>от 490 ₽</strong>
+              <button type="button" data-add-item="film-base">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/hydrogel-film.svg" alt=""></span>
+            <h3>Гидрогелевая пленка</h3>
+            <p>Глянцевая, матовая, антишпион или VIP-пленка под модель устройства.</p>
+            <div class="service-card__bottom">
+              <strong>от 490 ₽</strong>
+              <button type="button" data-add-item="film-base">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/data-transfer.svg" alt=""></span>
+            <h3>Перенос данных</h3>
+            <p>Перенесем фото, контакты, мессенджеры и важные файлы.</p>
+            <div class="service-card__bottom">
+              <strong>от 990 ₽</strong>
+              <button type="button" data-add-item="data-transfer">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/documents-photo.svg" alt=""></span>
+            <h3>Фото на документы</h3>
+            <p>Срочное фото для документов с подготовкой к печати.</p>
+            <div class="service-card__bottom">
+              <strong>от 350 ₽</strong>
+              <button type="button" data-add-item="photo-docs">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/print-copy.svg" alt=""></span>
+            <h3>Печать и копицентр</h3>
+            <p>Печать, сканирование и копии документов.</p>
+            <div class="service-card__bottom">
+              <strong>от 50 ₽</strong>
+              <button type="button" data-add-item="print-a4">Уточнить цену</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon"><img class="icon service-icon" src="assets/icons/accessories.svg" alt=""></span>
+            <h3>Аксессуары</h3>
+            <p>Кабели, зарядки, чехлы, наушники и полезные аксессуары в наличии.</p>
+            <div class="service-card__bottom">
+              <strong>от 290 ₽</strong>
+              <button type="button" data-add-item="phone-accessories">Уточнить цену</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section catalog-band" id="catalog" aria-labelledby="catalog-title">
+        <div class="page-shell">
+          <div class="section__heading section__heading--split">
+            <div>
+              <p class="eyebrow">Каталог</p>
+              <h2 id="catalog-title">Товары и услуги, которые можно добавить в заявку</h2>
+            </div>
+            <p>Точные цены указаны там, где они есть в исходных данных. Остальные позиции идут как “от … ₽” или “цена уточняется”.</p>
+          </div>
+
+          <div class="catalog-toolbar" aria-label="Фильтр каталога">
+            <button class="chip is-active" type="button" data-filter="all">Все</button>
+            <button class="chip" type="button" data-filter="repair">Ремонт</button>
+            <button class="chip" type="button" data-filter="protection">Пленки и стекла</button>
+            <button class="chip" type="button" data-filter="print">Печать</button>
+            <button class="chip" type="button" data-filter="accessory">Аксессуары</button>
+          </div>
+
+          <div class="product-grid" data-product-grid></div>
+        </div>
+      </section>
+
+      <section class="section why-section" id="why" aria-labelledby="why-title">
+        <div class="page-shell">
+          <div class="section__heading section__heading--center">
+            <p class="eyebrow">Почему выбирают нас</p>
+            <h2 id="why-title">Без навязанных работ, с понятной ценой и аккуратным подходом</h2>
+          </div>
+
+          <div class="why-grid">
+            <article><img class="icon feature-icon" src="assets/icons/fast-diagnostics.svg" alt="">Сначала диагностика, потом цена</article>
+            <article><img class="icon feature-icon" src="assets/icons/honest-price.svg" alt="">Не навязываем лишний ремонт</article>
+            <article><img class="icon feature-icon" src="assets/icons/warranty.svg" alt="">Гарантия на работы и аккуратный подход</article>
+            <article><img class="icon feature-icon" src="assets/icons/accessories.svg" alt="">Можно купить аксессуары сразу после ремонта</article>
+            <article><img class="icon feature-icon" src="assets/icons/location.svg" alt="">Удобное расположение в Саввино, рядом с Пятерочкой</article>
+            <article><img class="icon feature-icon" src="assets/icons/card-payment.svg" alt="">Оплата картой, Wi-Fi, предварительная запись</article>
+            <article><img class="icon feature-icon" src="assets/icons/documents-photo.svg" alt="">Срочное фото и печать документов</article>
+            <article><img class="icon feature-icon" src="assets/icons/discount.svg" alt="">Ремонт смарт-часов, скидки и акции</article>
+            <article><img class="icon feature-icon" src="assets/icons/rating.svg" alt="">Рейтинг 5.0 на Яндекс Картах</article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+        <div class="page-shell">
+          <div class="reviews__top">
+            <div>
+              <p class="eyebrow">Отзывы</p>
+              <h2 id="reviews-title">Рейтинг 5.0 на Яндекс Картах</h2>
+              <p>31 отзыв о сервисе, ремонте и аккуратной поклейке пленок.</p>
+            </div>
+            <a class="button button--gold" href="https://yandex.ru/maps/org/studiya_remonta/223402604458/" target="_blank" rel="noopener">Оставить отзыв на Яндекс Картах</a>
+          </div>
+
+          <div class="review-grid">
+            <article>
+              <span>★★★★★</span>
+              <p>Хочу выразить огромную благодарность мастеру Богдану. Неисправность нашли и устранили быстро, отношение к клиенту вежливое и приятное. Также наклеили глянцевую пленку на экран - выглядит очень аккуратно.</p>
+            </article>
+            <article>
+              <span>★★★★★</span>
+              <p>Рекомендуем это место! Работа сделана быстро и качественно!</p>
+            </article>
+            <article>
+              <span>★★★★★</span>
+              <p>Клеили защитную пленку на часы и телефон. Все четко, быстро и качественно. Теперь только сюда буду обращаться.</p>
+            </article>
+            <article>
+              <span>★★★★★</span>
+              <p>Была проблема с зарядкой телефона. Мастер вместо дорогой замены порта предложил почистить порт, а также почистил динамики и микрофон. Телефон стал как новый!</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section page-shell faq" id="faq" aria-labelledby="faq-title">
+        <div class="section__heading section__heading--center">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Вопросы и ответы</h2>
+        </div>
+        <div class="faq__list">
+          <details>
+            <summary><img class="mini-icon" src="assets/icons/fast-diagnostics.svg" alt="">Сколько стоит диагностика?</summary>
+            <p>Точная цена зависит от устройства и неисправности. Сначала мастер проводит осмотр, затем называет стоимость ремонта.</p>
+          </details>
+          <details>
+            <summary><img class="mini-icon" src="assets/icons/honest-price.svg" alt="">Можно ли узнать цену до ремонта?</summary>
+            <p>Да. Сначала диагностика и согласование цены, только потом ремонт.</p>
+          </details>
+          <details>
+            <summary><img class="mini-icon" src="assets/icons/appointment.svg" alt="">Делаете ли срочный ремонт?</summary>
+            <p>Да, многие работы можно выполнить в день обращения. Срок зависит от модели устройства и наличия деталей.</p>
+          </details>
+          <details>
+            <summary><img class="mini-icon" src="assets/icons/protective-glass.svg" alt="">Можно ли сразу наклеить пленку или стекло?</summary>
+            <p>Да, в студии есть защитные пленки, стекла и аксессуары.</p>
+          </details>
+          <details>
+            <summary><img class="mini-icon" src="assets/icons/address.svg" alt="">Где вы находитесь?</summary>
+            <p>Балашиха, микрорайон Саввино, Саввинская улица, 10, при входе в Пятерочку.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacts" aria-labelledby="contacts-title">
+        <div class="page-shell contact-section__inner">
+          <div class="contact-copy">
+            <p class="eyebrow">Контакты</p>
+            <h2 id="contacts-title">Студия ремонта в Саввино</h2>
+            <p>
+              Балашиха, мкр. Саввино, Саввинская улица, 10.
+              Ориентир: при входе в Пятерочку, рядом с Пятерочкой и Чижиком.
+            </p>
+            <div class="contact-list" aria-label="Контактная информация">
+              <span><img class="icon feature-icon" src="assets/icons/phone.svg" alt="">+7 915 038-54-74</span>
+              <span><img class="icon feature-icon" src="assets/icons/clock.svg" alt="">Ежедневно 09:00-22:00</span>
+              <span><img class="icon feature-icon" src="assets/icons/address.svg" alt="">Саввинская улица, 10</span>
+            </div>
+            <div class="contact-actions">
+              <a class="button button--gold" href="tel:+79150385474"><img class="button-icon" src="assets/icons/phone.svg" alt="">Позвонить</a>
+              <a class="button button--light" href="https://wa.me/79150385474" target="_blank" rel="noopener"><img class="button-icon" src="assets/icons/whatsapp.svg" alt="">Написать в WhatsApp</a>
+              <a class="button button--line" href="https://yandex.ru/maps/org/studiya_remonta/223402604458/" target="_blank" rel="noopener"><img class="button-icon" src="assets/icons/map.svg" alt="">Открыть в Яндекс Картах</a>
+            </div>
+          </div>
+
+          <div class="map-card map-card--embed">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?z=12&ol=biz&oid=223402604458"
+              width="560"
+              height="400"
+              frameborder="0"
+              loading="lazy"
+              title="Студия ремонта на Яндекс Картах"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell site-footer__inner">
+        <div>
+          <strong>Студия ремонта</strong>
+          <p>Ремонт телефонов, ноутбуков, аксессуары и печать документов.</p>
+        </div>
+        <nav aria-label="Разделы сайта">
+          <a href="#services">Услуги</a>
+          <a href="#quiz">Подбор услуги</a>
+          <a href="catalog.html">Каталог</a>
+          <a href="#why">Почему мы</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+        <div>
+          <a href="tel:+79150385474">+7 915 038-54-74</a>
+          <p>Балашиха, мкр. Саввино, Саввинская улица, 10</p>
+        </div>
+      </div>
+    </footer>
+
+    <aside class="cart-drawer" aria-hidden="true" data-cart-drawer>
+      <div class="cart-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+        <div class="cart-drawer__header">
+          <div>
+            <p class="eyebrow">Заявка</p>
+            <h2 id="cart-title">Корзина заявки</h2>
+          </div>
+          <button class="icon-button" type="button" data-close-cart aria-label="Закрыть корзину">×</button>
+        </div>
+
+        <div class="cart-empty" data-cart-empty>
+          <h3>Пока пусто</h3>
+          <p>Добавьте услугу или товар из каталога, и они появятся здесь.</p>
+        </div>
+
+        <div class="cart-items" data-cart-items></div>
+
+        <div class="cart-total">
+          <span>Ориентировочно</span>
+          <strong data-cart-total>0 ₽</strong>
+        </div>
+
+        <form class="order-form" data-order-form>
+          <label>
+            Имя
+            <input name="name" autocomplete="name" placeholder="Например, Антон" required>
+          </label>
+          <label>
+            Телефон
+            <input name="phone" autocomplete="tel" placeholder="+7 999 123-45-67" required>
+          </label>
+          <label>
+            Модель устройства или услуга
+            <input name="device" placeholder="iPhone 13, ноутбук Asus, печать А4...">
+          </label>
+          <label>
+            Комментарий
+            <textarea name="comment" rows="3" placeholder="Что случилось, когда удобно связаться"></textarea>
+          </label>
+          <button class="button button--gold" type="submit">Отправить заявку</button>
+          <p class="form-note" data-form-note>
+            Заявка откроется в WhatsApp с выбранными позициями, моделью устройства и комментарием.
+          </p>
+        </form>
+      </div>
+    </aside>
+
+    <template id="product-template">
+      <article class="product-card">
+        <div class="product-card__icon" aria-hidden="true"></div>
+        <div class="product-card__content">
+          <p class="product-card__type"></p>
+          <h3></h3>
+          <p class="product-card__desc"></p>
+        </div>
+        <div class="product-card__bottom">
+          <strong></strong>
+          <button class="button button--small" type="button">Проверить наличие</button>
+        </div>
+      </article>
+    </template>
+
+    <div class="mobile-sticky" aria-label="Быстрые действия">
+      <a href="tel:+79150385474"><img class="button-icon" src="assets/icons/phone.svg" alt="">Позвонить</a>
+      <a href="https://wa.me/79150385474" target="_blank" rel="noopener"><img class="button-icon" src="assets/icons/whatsapp.svg" alt="">WhatsApp</a>
+      <a href="https://yandex.ru/maps/org/studiya_remonta/223402604458/" target="_blank" rel="noopener"><img class="button-icon" src="assets/icons/map.svg" alt="">Маршрут</a>
+    </div>
+
+    <script src="app.js" defer></script>
+    <script src="quiz.js" defer></script>
+  </body>
+</html>

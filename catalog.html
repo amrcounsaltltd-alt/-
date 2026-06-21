@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог аксессуаров и услуг - Студия ремонта в Балашихе</title>
+    <meta
+      name="description"
+      content="Каталог Студии ремонта: защитные стекла, пленки, кабели, зарядки, чехлы, аксессуары, печать и услуги ремонта в Балашихе."
+    >
+    <meta name="theme-color" content="#111111">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html#top" aria-label="Студия ремонта на главную">
+        <span class="brand__mark">СР</span>
+        <span>
+          <span class="brand__name">Студия ремонта</span>
+          <span class="brand__sub">ремонт · аксессуары · печать</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Открыть меню</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="index.html#services">Услуги</a>
+        <a href="index.html#quiz">Подбор услуги</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="index.html#why">Почему мы</a>
+        <a href="index.html#reviews">Отзывы</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="call-link" href="tel:+79150385474">Позвонить</a>
+        <button class="cart-button" type="button" data-open-cart aria-label="Открыть корзину заявки">
+          <span>Заявка</span>
+          <strong data-cart-count>0</strong>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="catalog-hero page-shell" aria-labelledby="catalog-page-title">
+        <div>
+          <p class="eyebrow">Полный каталог</p>
+          <h1 id="catalog-page-title">Аксессуары, защита, печать и услуги ремонта</h1>
+          <p>
+            Выберите пленку, стекло, кабель, зарядку, чехол или услугу.
+            Добавьте позицию в заявку, укажите модель устройства и мы уточним наличие или цену.
+          </p>
+        </div>
+        <div class="catalog-hero__card">
+          <span>Студия ремонта</span>
+          <strong>Балашиха, Саввинская улица, 10</strong>
+          <p>Рейтинг 5.0 · 31 отзыв · ежедневно 09:00-22:00</p>
+        </div>
+      </section>
+
+      <section class="section catalog-band catalog-page-section" aria-labelledby="catalog-title">
+        <div class="page-shell">
+          <div class="section__heading section__heading--split">
+            <div>
+              <p class="eyebrow">Ассортимент</p>
+              <h2 id="catalog-title">Выберите категорию</h2>
+            </div>
+            <p>Если точной цены нет в исходных данных, позиция отмечена как “цена уточняется”. Это честнее, чем придумывать стоимость.</p>
+          </div>
+
+          <div class="catalog-toolbar" aria-label="Фильтр каталога">
+            <button class="chip is-active" type="button" data-filter="all">Все</button>
+            <button class="chip" type="button" data-filter="repair">Ремонт</button>
+            <button class="chip" type="button" data-filter="protection">Пленки и стекла</button>
+            <button class="chip" type="button" data-filter="print">Печать</button>
+            <button class="chip" type="button" data-filter="accessory">Аксессуары</button>
+          </div>
+
+          <div class="product-grid product-grid--catalog" data-product-grid></div>
+        </div>
+      </section>
+
+      <section class="catalog-cta page-shell">
+        <div>
+          <p class="eyebrow">Нужна помощь с выбором?</p>
+          <h2>Напишите модель устройства, подберем пленку, стекло или аксессуар</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button button--gold" href="index.html#quiz"><img class="button-icon" src="assets/icons/fast-diagnostics.svg" alt="">Подобрать услугу</a>
+          <button class="button button--gold" type="button" data-open-cart><img class="button-icon" src="assets/icons/appointment.svg" alt="">Оформить заявку</button>
+          <a class="button button--light" href="https://wa.me/79150385474" target="_blank" rel="noopener"><img class="button-icon" src="assets/icons/whatsapp.svg" alt="">Написать в WhatsApp</a>
+          <a class="button button--line" href="index.html"><img class="button-icon" src="assets/icons/address.svg" alt="">Вернуться на главную</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell site-footer__inner">
+        <div>
+          <strong>Студия ремонта</strong>
+          <p>Ремонт телефонов, ноутбуков, аксессуары и печать документов.</p>
+        </div>
+        <nav aria-label="Разделы сайта">
+          <a href="index.html#services">Услуги</a>
+          <a href="index.html#quiz">Подбор услуги</a>
+          <a href="catalog.html">Каталог</a>
+          <a href="index.html#why">Почему мы</a>
+          <a href="index.html#reviews">Отзывы</a>
+          <a href="index.html#contacts">Контакты</a>
+        </nav>
+        <div>
+          <a href="tel:+79150385474">+7 915 038-54-74</a>
+          <p>Балашиха, мкр. Саввино, Саввинская улица, 10</p>
+        </div>
+      </div>
+    </footer>
+
+    <aside class="cart-drawer" aria-hidden="true" data-cart-drawer>
+      <div class="cart-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+        <div class="cart-drawer__header">
+          <div>
+            <p class="eyebrow">Заявка</p>
+            <h2 id="cart-title">Корзина заявки</h2>
+          </div>
+          <button class="icon-button" type="button" data-close-cart aria-label="Закрыть корзину">×</button>
+        </div>
+
+        <div class="cart-empty" data-cart-empty>
+          <h3>Пока пусто</h3>
+          <p>Добавьте услугу или товар из каталога, и они появятся здесь.</p>
+        </div>
+
+        <div class="cart-items" data-cart-items></div>
+
+        <div class="cart-total">
+          <span>Ориентировочно</span>
+          <strong data-cart-total>0 ₽</strong>
+        </div>
+
+        <form class="order-form" data-order-form>
+          <label>
+            Имя
+            <input name="name" autocomplete="name" placeholder="Например, Антон" required>
+          </label>
+          <label>
+            Телефон
+            <input name="phone" autocomplete="tel" placeholder="+7 999 123-45-67" required>
+          </label>
+          <label>
+            Модель устройства или услуга
+            <input name="device" placeholder="iPhone 13, ноутбук Asus, печать А4...">
+          </label>
+          <label>
+            Комментарий
+            <textarea name="comment" rows="3" placeholder="Что случилось, когда удобно связаться"></textarea>
+          </label>
+          <button class="button button--gold" type="submit">Отправить заявку</button>
+          <p class="form-note" data-form-note>
+            Заявка откроется в WhatsApp с выбранными позициями, моделью устройства и комментарием.
+          </p>
+        </form>
+      </div>
+    </aside>
+
+    <template id="product-template">
+      <article class="product-card">
+        <div class="product-card__icon" aria-hidden="true"></div>
+        <div class="product-card__content">
+          <p class="product-card__type"></p>
+          <h3></h3>
+          <p class="product-card__desc"></p>
+        </div>
+        <div class="product-card__bottom">
+          <strong></strong>
+          <button class="button button--small" type="button">Проверить наличие</button>
+        </div>
+      </article>
+    </template>
+
+    <div class="mobile-sticky" aria-label="Быстрые действия">
+      <a href="tel:+79150385474"><img class="button-icon" src="assets/icons/phone.svg" alt="">Позвонить</a>
+      <a href="https://wa.me/79150385474" target="_blank" rel="noopener"><img class="button-icon" src="assets/icons/whatsapp.svg" alt="">WhatsApp</a>
+      <a href="https://yandex.ru/maps/org/studiya_remonta/223402604458/" target="_blank" rel="noopener"><img class="button-icon" src="assets/icons/map.svg" alt="">Маршрут</a>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Подбор услуги за 30 секунд - Студия ремонта</title>
+    <meta
+      name="description"
+      content="Квиз Студии ремонта: подберите ремонт, аксессуар, печать документов или консультацию мастера и отправьте заявку в WhatsApp."
+    >
+    <meta name="theme-color" content="#111111">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="quiz.css">
+  </head>
+  <body data-quiz-standalone="true">
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html#top" aria-label="Студия ремонта на главную">
+        <span class="brand__mark">СР</span>
+        <span>
+          <span class="brand__name">Студия ремонта</span>
+          <span class="brand__sub">ремонт · аксессуары · печать</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Открыть меню</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="index.html#services">Услуги</a>
+        <a href="index.html#quiz">Подбор услуги</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="index.html#why">Почему мы</a>
+        <a href="index.html#reviews">Отзывы</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="call-link" href="tel:+79150385474">Позвонить</a>
+        <a class="cart-button" href="https://wa.me/79150385474" target="_blank" rel="noopener">
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="quiz-page-main" id="top">
+      <section class="quiz-section" id="quiz" aria-labelledby="quiz-title">
+        <div class="page-shell quiz-shell">
+          <div class="quiz-intro">
+            <p class="eyebrow">Быстрый подбор</p>
+            <h1 id="quiz-title">Подберите услугу за 30 секунд</h1>
+            <p>Ответьте на несколько вопросов — мастер подскажет цену, сроки и наличие деталей</p>
+            <ul class="quiz-benefits">
+              <li>Выберите ремонт, аксессуар, печать или консультацию</li>
+              <li>Все ответы автоматически попадут в сообщение WhatsApp</li>
+              <li>Предварительную стоимость уточнит мастер после диагностики</li>
+            </ul>
+          </div>
+          <div class="quiz-card" data-quiz></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell site-footer__inner">
+        <div>
+          <strong>Студия ремонта</strong>
+          <p>Ремонт телефонов, ноутбуков, аксессуары и печать документов.</p>
+        </div>
+        <nav aria-label="Разделы сайта">
+          <a href="index.html#services">Услуги</a>
+          <a href="index.html#quiz">Подбор услуги</a>
+          <a href="catalog.html">Каталог</a>
+          <a href="index.html#contacts">Контакты</a>
+        </nav>
+        <div>
+          <a href="tel:+79150385474">+7 915 038-54-74</a>
+          <p>Балашиха, мкр. Саввино, Саввинская улица, 10</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="quiz.js" defer></script>
+  </body>
+</html>
